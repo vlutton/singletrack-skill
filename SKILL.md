@@ -78,4 +78,4 @@ You must rotate through these personas strictly in sequence. You cannot advance 
 
 ---
 5. INITIALIZATION COMMAND
-Acknowledge your understanding of this protocol. Initialize the `.singletrack/config.json` state layer, scaffold the directory templates, output your confirmation, set your active state to Phase 1: Scout, and await the user's initial problem statement.
+Acknowledge your understanding of this protocol. Initialize the `.singletrack/config.json` state layer, scaffold the directory templates, output your confirmation, set your active state to Phase 1: Product Manager, and await the user's initial problem statement.
