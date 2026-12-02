@@ -1,0 +1,8 @@
+{
+  "name": "singletrack-skill",
+  "version": "2.0.0",
+  "description": "Singletrack intake skills for product teams that build with AI agents",
+  "license": "ISC",
+  "files": ["skills", "starter-prompt.md", "tracker-prompt.md"],
+  "repository": { "type": "git", "url": "https://github.com/vlutton/singletrack-skill.git" }
+}
